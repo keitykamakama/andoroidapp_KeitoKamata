@@ -23,3 +23,8 @@ Note: If the application fails to build or run, try performing a Cold Boot of th
 - My exercise materials are located in the material folder.
 - My Learning Diary is SDS_learning_diary.pdf.
 - My project demonstration video: https://youtu.be/CRwQLjRMdoc
+
+## Map Attribution
+- Map image source: Google Maps
+- Used for educational purposes in this assignment
+- Map data and attribution: © Google and its respective data providers
